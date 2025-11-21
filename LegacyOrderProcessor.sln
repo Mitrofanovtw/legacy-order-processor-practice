@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LegacyOrderProcessor", "LegacyOrderProcessor\LegacyOrderProcessor.csproj", "{021DC435-3460-4784-AD51-7858CA0FD736}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LegacyOrderProcessor.Tests", "LegacyOrderProcessor.Tests\LegacyOrderProcessor.Tests.csproj", "{F143ECDF-362F-490B-A967-9375B4BEC8B8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{021DC435-3460-4784-AD51-7858CA0FD736}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{021DC435-3460-4784-AD51-7858CA0FD736}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{021DC435-3460-4784-AD51-7858CA0FD736}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{021DC435-3460-4784-AD51-7858CA0FD736}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F143ECDF-362F-490B-A967-9375B4BEC8B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F143ECDF-362F-490B-A967-9375B4BEC8B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F143ECDF-362F-490B-A967-9375B4BEC8B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F143ECDF-362F-490B-A967-9375B4BEC8B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {075E0F99-42C9-4820-AB93-B03903EB979B}
+	EndGlobalSection
+EndGlobal
